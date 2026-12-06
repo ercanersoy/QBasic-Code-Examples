@@ -1,6 +1,6 @@
 ' RNDDOTS.BAS - Randomize dots with color
-' Copyright (C) 2020-2021 Ercan Ersoy
-' This code licensed by MIT License.
+' Copyright (C) 2020-2026 Ercan Ersoy
+' This code licensed under MIT License.
 
 SCREEN 13
 
