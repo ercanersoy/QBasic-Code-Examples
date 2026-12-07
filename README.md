@@ -6,6 +6,7 @@ These files licensed under MIT License.
 
 ## Examples
 
+  * [3D FPS](3DFPS)
   * [Calculator](CALC)
   * [Display a Message](MESSAGE)
   * [Number Game](NUMGAME)
