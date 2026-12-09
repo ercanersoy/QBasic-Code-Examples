@@ -16,8 +16,8 @@ DECLARE SUB DrawCube (buf AS INTEGER, col AS INTEGER)
 CONST NV = 8        ' number of vertices
 CONST NE = 12       ' number of edges
 CONST SIZE = 100    ' half of the cube's edge length
-CONST DIST = 520    ' camera distance
-CONST FOV = 430     ' perspective factor
+CONST DIST = 1000   ' camera distance (far enough to avoid distortion)
+CONST FOV = 830     ' perspective factor (screen distance in pixels)
 CONST CX = 320      ' screen center X
 CONST CY = 240      ' screen center Y
 CONST GRAY = 42 + 42 * 256& + 42 * 65536   ' light gray (R, G, B: 0-63)
