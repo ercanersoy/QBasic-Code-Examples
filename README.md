@@ -9,6 +9,7 @@ These files licensed under MIT License.
   * [3D FPS](3DFPS)
   * [Calculator](CALC)
   * [Car Race](CARRACE)
+  * [Cube Animation](CUBE)
   * [Display a Message](MESSAGE)
   * [Number Game](NUMGAME)
   * [Print Lines to Default Printer](PRINT)
